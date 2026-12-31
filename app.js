@@ -10,7 +10,7 @@ document.addEventListener('DOMContentLoaded', () => {
   let selectedMood = '';
   let genreChart = null;
 
-  const accessToken ='BQA5xRkjQMnQQa-THPeLMyA-ckRWi89V5WqEmHkgFoCP-PzOPfRse8uCqc6QPm-5Mqf5PmLbOVvLW7xXI_bAtiDwIylyRKA5KA-cUl6i_P-9r2-43jjxI_LHTWJfrrtikCvKQDKoTQuU'; // Replace with actual access token
+  const accessToken ='BQBHmpgX8p4hSvyBWajNi9LZF9HELOBrHapdt1m5R-FPjPwSSGRP33VHapp8q8hZr1x9XkNT1FI1vlB9dvmSUcJj9cvKw67Zld9uYuBfp-wm3DPSRu_0_OLuEa-jaTnwFP83_8VW-g-7'; // Replace with actual access token
 
   const moodPlaylists = {
     Happy: '37i9dQZF1EIgG2NEOhqsD7',
